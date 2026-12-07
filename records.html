@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>各種記録</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- グローバルナビゲーション -->
+
+    <header>
+
+        <nav class="global-nav">
+
+            <a href="index.html">
+                概要
+            </a>
+
+            <a href="records.html" class="active">
+                各種記録
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- メインコンテンツ -->
+
+    <main>
+
+        <h1>各種記録</h1>
+
+        <div class="records-container">
+
+
+            <!-- 参加数ランキング -->
+
+            <section class="record-panel">
+
+                <h2>参加数ランキング</h2>
+
+                <table class="record-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>順位</th>
+                            <th>プレイヤー</th>
+                            <th>参加数</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="participation-ranking">
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+            <!-- 優勝回数ランキング -->
+
+            <section class="record-panel">
+
+                <h2>優勝回数ランキング</h2>
+
+                <table class="record-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>順位</th>
+                            <th>プレイヤー</th>
+                            <th>優勝回数</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="win-ranking">
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+            <!-- 連続参加記録 -->
+
+            <section class="record-panel">
+
+                <h2>連続参加記録</h2>
+
+                <table class="record-table win-streak-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>回数</th>
+                            <th>プレイヤー</th>
+                            <th>期間</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="participation-streak">
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+            <!-- 連続優勝記録 -->
+
+            <section class="record-panel">
+
+                <h2>連続優勝記録</h2>
+
+                <table class="record-table win-streak-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>回数</th>
+                            <th>プレイヤー</th>
+                            <th>期間</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="win-streak">
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- JavaScriptの読み込み -->
+
+    <script src="players.js"></script>
+    <script src="data.js"></script>
+    <script src="records.js"></script>
+
+</body>
+
+</html>

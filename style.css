@@ -1,0 +1,648 @@
+
+/* =========================
+   サイト全体
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222222;
+}
+
+
+/* =========================
+   グローバルナビゲーション
+========================= */
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+    padding: 20px 40px;
+}
+
+.global-nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+
+.global-nav a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+
+.global-nav a:hover {
+    color: #0066cc;
+}
+
+.global-nav a.active {
+    border-bottom: 2px solid #0066cc;
+}
+
+
+/* =========================
+   メインコンテンツ
+========================= */
+
+main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin: 20px 0 40px;
+}
+
+
+/* =========================
+   フレックスボックス
+========================= */
+
+.item-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+
+/* =========================
+   各要素
+========================= */
+
+.item {
+    flex: 0 0 calc((100% - 100px) / 6);
+    min-width: 0;
+    padding: 0;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    color: inherit;
+    font-family: inherit;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px #00000022;
+}
+
+.item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: #eeeeee;
+}
+
+.item-number {
+    display: block;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px;
+}
+
+
+/* =========================
+   ポップアップ
+========================= */
+
+.modal {
+    position: fixed;
+    width: 90%;
+    max-width: 600px;
+    max-height: 85vh;
+    padding: 30px;
+    border: none;
+    border-radius: 12px;
+    overflow-y: auto;
+}
+
+.modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+.modal h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.modal img {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+}
+
+.modal p {
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   タブレット対応
+========================= */
+
+@media screen and (max-width: 1000px) {
+
+    .item {
+        flex-basis: calc((100% - 60px) / 4);
+    }
+
+}
+
+
+/* =========================
+   スマートフォン対応
+========================= */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    .global-nav {
+        gap: 20px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin: 20px 0 30px;
+    }
+
+    .item-container {
+        gap: 10px;
+    }
+
+    .item {
+        flex-basis: calc((100% - 20px) / 3);
+    }
+
+    .item-number {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .modal {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================
+   小型スマートフォン対応
+========================= */
+
+@media screen and (max-width: 360px) {
+
+    .item {
+        flex-basis: calc((100% - 10px) / 2);
+    }
+
+}
+
+
+/* =========================
+   ダークモード
+========================= */
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+header {
+    background-color: #000000;
+    border-bottom: 1px solid #333333;
+}
+
+.global-nav a {
+    color: #cccccc;
+}
+
+.global-nav a:hover {
+    color: #ffffff;
+}
+
+.global-nav a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+.item {
+    background-color: #161616;
+    border: 1px solid #333333;
+    color: #ffffff;
+}
+
+.item:hover {
+    border-color: #888888;
+    box-shadow: 0 5px 15px #ffffff15;
+}
+
+.item img {
+    background-color: #252525;
+}
+
+.modal {
+    background-color: #161616;
+    color: #ffffff;
+    border: 1px solid #444444;
+}
+
+.modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.close-button {
+    color: #ffffff;
+}
+
+
+/* =========================
+   絞り込み機能
+========================= */
+
+.filter-panel {
+    background-color: #161616;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+    color-scheme: dark;
+}
+
+.filter-panel h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.filter-item {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 150px;
+    min-width: 0;
+    gap: 8px;
+}
+
+.filter-item label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.filter-item input,
+.filter-item select {
+    width: 100%;
+    min-width: 0;
+    min-height: 42px;
+    padding: 10px;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    background-color: #252525;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.filter-buttons button {
+    padding: 10px 25px;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    background-color: #333333;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.filter-buttons button:hover {
+    background-color: #555555;
+}
+
+#result-count {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.item[hidden] {
+    display: none !important;
+}
+
+
+/* スマートフォン対応 */
+
+@media screen and (max-width: 600px) {
+
+    .filter-panel {
+        padding: 15px;
+    }
+
+    .filter-container {
+        gap: 10px;
+    }
+
+    .filter-item {
+        flex-basis: calc((100% - 10px) / 2);
+    }
+
+    .filter-buttons button {
+        flex: 1;
+    }
+
+}
+
+
+/* =========================
+   絞り込み開閉ボタン
+========================= */
+
+#toggle-filter {
+    background-color: #161616;
+    color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#toggle-filter:hover {
+    background-color: #333333;
+}
+
+#toggle-filter[aria-expanded="true"] {
+    background-color: #444444;
+}
+
+
+/* 絞り込みメニューの非表示 */
+
+.filter-panel[hidden] {
+    display: none !important;
+}
+
+
+/* スマートフォン対応 */
+
+@media screen and (max-width: 600px) {
+
+    .global-nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    #toggle-filter {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* =========================
+   各種記録ページ
+========================= */
+
+.records-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+/* ランキングの表示領域 */
+
+.record-panel {
+    flex: 0 0 calc((100% - 20px) / 2);
+    min-width: 0;
+    background-color: #161616;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.record-panel h2 {
+    font-size: 22px;
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+
+/* =========================
+   ランキング表
+========================= */
+
+.record-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.record-table th {
+    background-color: #252525;
+    color: #cccccc;
+    padding: 12px 8px;
+    font-weight: bold;
+    border-bottom: 1px solid #555555;
+}
+
+.record-table td {
+    padding: 12px 8px;
+    text-align: center;
+    border-bottom: 1px solid #333333;
+    overflow-wrap: anywhere;
+}
+
+.record-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.record-table tbody tr:hover {
+    background-color: #222222;
+}
+
+
+/* =========================
+   上位3位の文字色
+========================= */
+
+/* 1位：金色 */
+
+.record-table .rank-1 td:first-child {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+
+/* 2位：銀色 */
+
+.record-table .rank-2 td:first-child {
+    color: #c0c0c0;
+    font-weight: bold;
+}
+
+
+/* 3位：銅色 */
+
+.record-table .rank-3 td:first-child {
+    color: #cd7f32;
+    font-weight: bold;
+}
+
+
+/* データ未登録時 */
+
+.empty-record {
+    color: #888888;
+}
+
+
+/* =========================
+   タブレット・スマートフォン対応
+========================= */
+
+@media screen and (max-width: 900px) {
+
+    .record-panel {
+        flex-basis: 100%;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .records-container {
+        gap: 15px;
+    }
+
+    .record-panel {
+        padding: 12px;
+    }
+
+    .record-panel h2 {
+        font-size: 18px;
+    }
+
+    .record-table {
+        font-size: 13px;
+    }
+
+    .record-table th,
+    .record-table td {
+        padding: 10px 4px;
+    }
+
+}
+
+
+/* =========================
+   連続優勝記録
+========================= */
+
+.win-streak-table .streak-count {
+
+    font-size: 22px;
+    font-weight: bold;
+
+    vertical-align: middle;
+    text-align: center;
+
+    color: #ffffff;
+
+    background-color: #202020;
+
+    border-right: 1px solid #444444;
+    border-bottom: 1px solid #555555;
+
+    width: 22%;
+
+}
+
+
+/* 回数が変わる部分の区切り線 */
+
+.win-streak-table .streak-group-start td {
+
+    border-top: 2px solid #555555;
+
+}
+
+
+/* 列の横幅 */
+
+.win-streak-table th:nth-child(1) {
+
+    width: 22%;
+
+}
+
+.win-streak-table th:nth-child(2) {
+
+    width: 38%;
+
+}
+
+.win-streak-table th:nth-child(3) {
+
+    width: 40%;
+
+}
+
+
+/* スマートフォン対応 */
+
+@media screen and (max-width: 600px) {
+
+    .win-streak-table .streak-count {
+
+        font-size: 18px;
+
+    }
+
+}

@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- グローバルナビゲーション -->
+    <header>
+        <nav class="global-nav">
+            <a href="index.html" class="active">概要</a>
+            <a href="records.html">各種記録</a>
+            <button type="button"
+            id="toggle-filter"
+            aria-expanded="false"
+            aria-controls="filter-panel">
+        絞り込み ▼
+    </button>
+        </nav>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main>
+
+        <h1>Quiz</h1>
+
+<!-- 絞り込み機能 -->
+
+<section class="filter-panel" id="filter-panel" hidden>
+
+    <h2>絞り込み</h2>
+
+    <div class="filter-container">
+
+        <div class="filter-item">
+            <label for="filter-player">参加者</label>
+            <select id="filter-player">
+                <option value="">指定なし</option>
+            </select>
+        </div>
+
+        <div class="filter-item">
+            <label for="filter-winner">優勝者</label>
+            <select id="filter-winner">
+                <option value="">指定なし</option>
+            </select>
+        </div>
+
+        <div class="filter-item">
+            <label for="filter-questions">問題数</label>
+            <input type="number"
+                   id="filter-questions"
+                   min="1"
+                   step="1"
+                   placeholder="指定なし">
+        </div>
+
+        <div class="filter-item">
+            <label for="filter-start">開始日</label>
+            <input type="date" id="filter-start">
+        </div>
+
+        <div class="filter-item">
+            <label for="filter-end">終了日</label>
+            <input type="date" id="filter-end">
+        </div>
+
+    </div>
+
+    <div class="filter-buttons">
+
+        <button type="button" id="apply-filter">
+            絞り込む
+        </button>
+
+        <button type="button" id="reset-filter">
+            解除
+        </button>
+
+    </div>
+
+    <p id="result-count"></p>
+
+</section>
+
+
+        <!-- 各要素の表示領域 -->
+        <div id="item-container" class="item-container">
+        </div>
+
+    </main>
+
+    <!-- 概要のポップアップ -->
+    <dialog id="modal" class="modal">
+
+        <button id="close-modal" class="close-button"
+                aria-label="閉じる">×</button>
+
+        <h2 id="modal-title"></h2>
+
+        <img id="modal-image" src="" alt="">
+
+        <h3>概要</h3>
+
+        <p id="modal-description"></p>
+
+    </dialog>
+
+    <script src="players.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
