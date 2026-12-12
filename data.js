@@ -802,7 +802,8 @@ const descriptions = {
         questions: 17,
         players: ["B","A","P","N"],
         winner: ["B"],
-        accuracy: 53.68
+        accuracy: 53.68,
+        note:"コラム穴埋めクイズが実施された。経緯は覚えていない。"
     },
 
     100: {
@@ -843,7 +844,8 @@ const descriptions = {
         questions: 20,
         players: ["N","A","B","H"],
         winner: ["N"],
-        accuracy: 82.5
+        accuracy: 82.5,
+        note:"スマブラのキャラをあだ名から当てるクイズが出題された。\nQuizの中でも屈指の正答率の高さを誇り、この記録はQuiz176の実施まで破られることはなかった。"
     },
 
     105: {
@@ -963,7 +965,8 @@ const descriptions = {
         questions: 30,
         players: ["N","B","M","1"],
         winner: ["N"],
-        accuracy: 17.92
+        accuracy: 17.92,
+        note:"グラネインのツイートを穴埋め問題として出題。\n正答率は非常に低く、誰もグラネインを見ていないことが露呈した。"
     },
 
     120: {
@@ -1099,7 +1102,8 @@ const descriptions = {
         questions: 30,
         players: ["A","M","B","N","Z","1"],
         winner: ["A"],
-        accuracy: 39.72
+        accuracy: 39.72,
+        note:"元は全て4択クイズにして出題する予定だった。\nその後、4択クイズではない普通のクイズも追加した。\nしかし、4択クイズに4択クイズであることを記載し忘れ、混乱を招いた。"
     },
 
     137: {
@@ -1171,7 +1175,8 @@ const descriptions = {
         questions: 30,
         players: ["B","M"],
         winner: ["B","M"],
-        accuracy: 46.67
+        accuracy: 46.67,
+        note:"全て4択クイズであった。この形式の影響で、愛戦は参加を拒否した。"
     },
 
     146: {
@@ -1551,27 +1556,28 @@ const descriptions = {
     },
 
     193: {
-        date: "",
-        questions: null,
-        players: [],
-        winner: [],
-        accuracy: null
+        date: "2026-12-08",
+        questions: 38,
+        players: ["N","A","B","M","Y"],
+        winner: ["N","A"],
+        accuracy: 60.0,
+        note:"今までみんはやで使われた名前を見て、誰の名前かを答えるクイズであった。"
     },
 
     194: {
-        date: "",
-        questions: null,
-        players: [],
-        winner: [],
-        accuracy: null
+        date: "2026-12-10",
+        questions: 280,
+        players: ["A","B","N","Y"],
+        winner: ["A"],
+        accuracy: 43.304
     },
 
     195: {
-        date: "",
-        questions: null,
-        players: [],
-        winner: [],
-        accuracy: null
+        date: "2026-12-12",
+        questions: 18,
+        players: ["A","N","B"],
+        winner: ["A"],
+        accuracy: 62.037
     },
 
     196: {
