@@ -1581,11 +1581,12 @@ const descriptions = {
     },
 
     196: {
-        date: "",
-        questions: null,
-        players: [],
-        winner: [],
-        accuracy: null
+        date: "2026-12-14",
+        questions: 30,
+        players: ["A","Y","B","N"],
+        winner: ["A"],
+        accuracy: 12.083,
+        note:"バナナさんの「とっても楽しいクイズ」と似た形式のクイズを開催した。\n当然ながら結果はカスであった。"
     },
 
     197: {
