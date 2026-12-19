@@ -1590,19 +1590,19 @@ const descriptions = {
     },
 
     197: {
-        date: "",
-        questions: null,
-        players: [],
-        winner: [],
-        accuracy: null
+        date: "2026-12-16",
+        questions: 30,
+        players: ["A","B","N","Y"],
+        winner: ["A"],
+        accuracy: 44.167
     },
 
     198: {
-        date: "",
-        questions: null,
-        players: [],
-        winner: [],
-        accuracy: null
+        date: "2026-12-19",
+        questions: 13,
+        players: ["A","N","B","Y"],
+        winner: ["A"],
+        accuracy: 39.423
     },
 
     199: {
